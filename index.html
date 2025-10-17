@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOPCART</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">MyStore</div>
+    <div class="search-area">
+      <input id="search-input" placeholder="Search products..." />
+    </div>
+    <div class="controls">
+      <select id="category-filter">
+        <option value="all">All Categories</option>
+      </select>
+      <select id="sort-select">
+        <option value="default">Sort</option>
+        <option value="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="rating-desc">Rating</option>
+      </select>
+      <button id="cart-btn">🛒 <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <!-- Products -->
+  <main>
+    <section id="product-grid" class="product-grid"></section>
+  </main>
+
+  <!-- Cart Sidebar -->
+  <aside id="cart-sidebar" class="cart-sidebar closed">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="close-cart">Close</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div>Total: $<span id="cart-total">0</span></div>
+      <button id="clear-cart">Clear Cart</button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay hidden"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
