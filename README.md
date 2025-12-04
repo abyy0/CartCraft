@@ -16,7 +16,3 @@ A responsive **front-end e-commerce web application** built with **HTML, CSS, an
 - **Tools**: VS Code, Live Server
 - **Browser**: Tested on Chrome/Edge
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/nidhi2020974/E-Commerce-Shopping-Website.git
